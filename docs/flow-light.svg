@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">How Fundamentals Kasten works</title>
+  <desc id="desc">Diagram. Each note climbs a status ladder you climb yourself: stub, drafted, explained, tested, drawn as a square that fills in. Below, an AI examiner can ask questions, but a hook stands between it and the notes: it never writes them.</desc>
+  <rect x="0" y="0" width="1200" height="1" fill="#D4D4D4"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" letter-spacing="2">
+  <line x1="40" y1="92" x2="910" y2="92" stroke="#111111" stroke-width="2.5"/>
+  <polyline points="620,168 620,128" fill="none" stroke="#767676" stroke-width="2.5" stroke-dasharray="7 7"/>
+  <rect x="28.5" y="80.5" width="23" height="23" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+  <rect x="318.5" y="80.5" width="23" height="23" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><rect x="317.0" y="92" width="26" height="13.0" fill="#111111"/>
+  <rect x="607.0" y="79.0" width="26" height="26" fill="#111111"/>
+  <rect x="889.0" y="71.0" width="42" height="42" fill="#FFFFFF" stroke="#111111" stroke-width="2"/><rect x="897.0" y="79.0" width="26" height="26" fill="#111111"/>
+  <rect x="584.0" y="123.5" width="72" height="5" fill="#111111"/>
+  <circle cx="620" cy="168" r="13" fill="#E0452F"/>
+  <text x="27.0" y="52" text-anchor="start" fill="#767676">STUB</text>
+  <text x="330" y="52" text-anchor="middle" fill="#767676">DRAFTED</text>
+  <text x="620" y="52" text-anchor="middle" fill="#767676">EXPLAINED</text>
+  <text x="910" y="52" text-anchor="middle" fill="#767676">TESTED</text>
+  <text x="1188" y="101" text-anchor="end" fill="#111111">YOU WRITE</text>
+  <text x="620" y="218" text-anchor="middle" fill="#767676">EXAMINER · ASKS, NEVER WRITES</text>
+  </g>
+</svg>

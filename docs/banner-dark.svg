@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Fundamentals Kasten</title>
+  <desc id="desc">Fundamentals Kasten, a Zettelkasten template for Markdown, Obsidian and Claude Code. Beside the tagline, a small mark: four squares that fill in from empty to framed, a note going from stub to tested, and below them a single dot for the AI examiner, blocked from the notes by a horizontal bar. Tagline: Every note ships empty. You fill it in.</desc>
+  <style>
+    .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g class="mono" font-size="22" letter-spacing="2.5" fill="#8B949E">
+    <text x="0" y="30">ZETTELKASTEN</text>
+    <text x="440" y="30">MARKDOWN · OBSIDIAN · CLAUDE CODE</text>
+    <text x="1200" y="30" text-anchor="end">TEMPLATE</text>
+  </g>
+  <rect x="0" y="52" width="1200" height="3" fill="#F0F0F0"/>
+  <text class="sans" x="-8" y="222" font-size="118" font-weight="700" letter-spacing="-5.2" fill="#F0F0F0">Fundamentals Kasten</text>
+  <rect x="0" y="282" width="1200" height="1" fill="#30363D"/>
+  <g transform="translate(0 322)">
+    <rect x="1.25" y="1.25" width="19.5" height="19.5" fill="none" stroke="#F0F0F0" stroke-width="2.5"/>
+    <rect x="37.25" y="1.25" width="19.5" height="19.5" fill="none" stroke="#F0F0F0" stroke-width="2.5"/>
+    <rect x="36" y="11" width="22" height="11" fill="#F0F0F0"/>
+    <rect x="72" y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="102" y="-6" width="34" height="34" fill="none" stroke="#F0F0F0" stroke-width="2"/>
+    <rect x="108" y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="61" y="34" width="44" height="4" fill="#F0F0F0"/>
+    <circle cx="83" cy="56" r="11" fill="#F0614D"/>
+  </g>
+  <g class="sans" font-size="44" letter-spacing="-0.8">
+    <text x="440" y="342" fill="#F0F0F0" font-weight="500">Every note ships empty.</text>
+    <text x="440" y="392" fill="#8B949E" font-weight="400">You fill it in.</text>
+  </g>
+</svg>

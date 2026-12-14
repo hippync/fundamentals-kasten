@@ -1,4 +1,7 @@
-<h1 align="center">Fundamentals Kasten</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" width="100%" alt="Fundamentals Kasten, a Zettelkasten template for Markdown, Obsidian and Claude Code. A small mark of four squares filling in, with a dot blocked below them by a bar, sits beside the tagline: Every note ships empty. You fill it in.">
+</picture>
 
 <p align="center">
   <b>The software engineering fundamentals that outlast every framework, as a Zettelkasten you fill in yourself.</b><br>
@@ -6,12 +9,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hippync/fundamentals-kasten/generate"><img alt="Use this template" src="https://img.shields.io/badge/use%20this-template-2ea44f?logo=github"></a>
-  <a href="LICENSE"><img alt="Notes: CC BY-SA 4.0" src="https://img.shields.io/badge/notes-CC%20BY--SA%204.0-lightgrey"></a>
-  <img alt="Scripts and Breakpoint: MIT" src="https://img.shields.io/badge/scripts%20%26%20Breakpoint-MIT-blue">
-  <img alt="Works in Obsidian" src="https://img.shields.io/badge/Obsidian-ready-7C3AED?logo=obsidian&logoColor=white">
-  <img alt="Zero plugins" src="https://img.shields.io/badge/plugins-none%20required-informational">
-  <img alt="Orphan notes: 0" src="https://img.shields.io/badge/orphan%20notes-0-success">
+  <a href="https://github.com/hippync/fundamentals-kasten/generate"><img alt="Use this template" src="https://img.shields.io/badge/use%20this-template-111111?logo=github"></a>
+  <a href="LICENSE"><img alt="Notes: CC BY-SA 4.0" src="https://img.shields.io/badge/notes-CC%20BY--SA%204.0-111111"></a>
+  <img alt="Scripts and Breakpoint: MIT" src="https://img.shields.io/badge/scripts%20%26%20Breakpoint-MIT-111111">
+  <img alt="Works in Obsidian" src="https://img.shields.io/badge/Obsidian-ready-111111?logo=obsidian&logoColor=white">
+  <img alt="Zero plugins" src="https://img.shields.io/badge/plugins-none%20required-111111">
+  <img alt="Orphan notes: 0" src="https://img.shields.io/badge/orphan%20notes-0-111111">
 </p>
 
 <p align="center">
@@ -108,6 +111,11 @@ That's why the status ladder has four rungs, not two:
 | 🌿 | `drafted` | You read a source and filled in the body. |
 | 🌳 | `explained` | You wrote *In my own words* with the book closed. |
 | 🔥 | `tested` | You predicted a failure mode and then caused it, or built something that depends on it. |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg">
+  <img src="docs/flow-light.svg" width="100%" alt="Diagram of Fundamentals Kasten: each note climbs from stub to drafted, explained and tested, and you write it. An AI examiner below is blocked from the notes by a hook: it asks, never writes.">
+</picture>
 
 Don't aim for a whole repo of 🌳, because that's collecting. Aim for every concept in your current block at 🌳 and that block's build at 🔥.
 
